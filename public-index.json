@@ -1,6 +1,6 @@
 {
   "site_name": "VesselOps Console",
-  "generated_at": "2026-06-01T20:56:18.789Z",
+  "generated_at": "2026-06-01T20:58:55.871Z",
   "doctrine": "The operator doesn't just make things. It knows when not to act.",
   "summary": "Public sanitized mirror of the VesselOps controlled-operator build. Local console remains private source of truth.",
   "roadmap": [
@@ -51,7 +51,7 @@
   ],
   "timeline": [
     {
-      "timestamp": "2026-06-01T20:56:18.789Z",
+      "timestamp": "2026-06-01T20:58:55.870Z",
       "kind": "approval-needed",
       "title": "founder_led_agency_v011 approval gate",
       "job_id": "founder_led_agency_v011",
@@ -60,7 +60,7 @@
       "next_action": "Generate local draft artifacts and validate safety gates."
     },
     {
-      "timestamp": "2026-06-01T20:56:18.789Z",
+      "timestamp": "2026-06-01T20:58:55.870Z",
       "kind": "approval-needed",
       "title": "sample_creative_cafe approval gate",
       "job_id": "sample_creative_cafe",
@@ -69,13 +69,22 @@
       "next_action": "Create creative brief and prompt batch template."
     },
     {
-      "timestamp": "2026-06-01T20:56:18.789Z",
+      "timestamp": "2026-06-01T20:58:55.870Z",
       "kind": "approval-needed",
       "title": "sample_relationship_ai_sme approval gate",
       "job_id": "sample_relationship_ai_sme",
       "safety": "human approval required before external action",
       "summary": "External actions disabled; human approval required before send/post/spend. Outreach drafts require approval before sending. Review outreach drafts marked approval-required.",
       "next_action": "Create sample prospects and draft research/outreach templates."
+    },
+    {
+      "timestamp": "2026-06-01T20:58:02.827Z",
+      "kind": "artifact",
+      "title": "FIVERR GIG 01 READY TO POST",
+      "job_id": "founder_led_agency_v011",
+      "safety": "read-only / no external actions",
+      "summary": "founder_led_agency_v011 updated FIVERR_GIG_01_READY_TO_POST.md",
+      "next_action": "Generate local draft artifacts and validate safety gates."
     },
     {
       "timestamp": "2026-06-01T20:56:18.729Z",
@@ -220,15 +229,6 @@
       "safety": "read-only / no external actions",
       "summary": "founder_led_agency_v011 updated sample_design_studio_owner.md",
       "next_action": "Generate local draft artifacts and validate safety gates."
-    },
-    {
-      "timestamp": "2026-06-01T13:25:02.678Z",
-      "kind": "artifact",
-      "title": "sample performance marketing partner",
-      "job_id": "founder_led_agency_v011",
-      "safety": "read-only / no external actions",
-      "summary": "founder_led_agency_v011 updated sample_performance_marketing_partner.md",
-      "next_action": "Generate local draft artifacts and validate safety gates."
     }
   ],
   "jobs": [
@@ -280,6 +280,11 @@
           "name": "DIRECTORY_SOURCING_WORKFLOW.md",
           "type": "md",
           "label": "founder-led-agency-v011/DIRECTORY_SOURCING_WORKFLOW.md"
+        },
+        {
+          "name": "FIVERR_GIG_01_READY_TO_POST.md",
+          "type": "md",
+          "label": "founder-led-agency-v011/FIVERR_GIG_01_READY_TO_POST.md"
         },
         {
           "name": "GTM_RND_PACKET.md",
