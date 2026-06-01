@@ -1,0 +1,177 @@
+{
+  "site_name": "VesselOps Console",
+  "generated_at": "2026-06-01T20:20:27.552Z",
+  "doctrine": "The operator doesn't just make things. It knows when not to act.",
+  "summary": "Public sanitized mirror of the VesselOps controlled-operator build. Local console remains private source of truth.",
+  "roadmap": [
+    {
+      "phase": "v0.1",
+      "title": "Bridge spine",
+      "status": "built",
+      "note": "File-backed runtime with status/generate/validate/report."
+    },
+    {
+      "phase": "v0.1.1",
+      "title": "Founder-led agency vertical",
+      "status": "built",
+      "note": "Draft-only money-motion vertical."
+    },
+    {
+      "phase": "v0.2",
+      "title": "Local Console",
+      "status": "built",
+      "note": "Read-only local mission control."
+    },
+    {
+      "phase": "v0.2.2",
+      "title": "GitHub Pages export",
+      "status": "draft",
+      "note": "Sanitized public mirror generated locally before publishing."
+    },
+    {
+      "phase": "v0.3",
+      "title": "Archive Engine",
+      "status": "planned",
+      "note": "7-day active window, keyword archives, memory pointers."
+    }
+  ],
+  "notes": [
+    {
+      "title": "Controlled Operator",
+      "body": "VesselOps is not a chatbot and not unchecked automation. It creates useful draft work, validates safety/showability, gates external action, and reports clearly."
+    },
+    {
+      "title": "Safety Boundary",
+      "body": "The public mirror excludes private prospect data, raw governor logs, credentials, unapproved outreach drafts, and internal memory dumps."
+    },
+    {
+      "title": "Operator Notes",
+      "body": "We share decision summaries, tradeoffs, concerns, and next-action reasoning — not hidden chain-of-thought."
+    }
+  ],
+  "jobs": [
+    {
+      "id": "founder_led_agency_v011",
+      "type": "relationship_outreach",
+      "status": "intake",
+      "goal": "Build a draft-only founder-led agency vertical sample for VesselOps v0.1.1. Prepare prospect research, outreach drafts, meeting briefs, and reports without external sending.",
+      "next_action": "Generate local draft artifacts and validate safety gates.",
+      "safety": "No external actions allowed. Draft, evaluate, report, and stop before send/post/spend.",
+      "approval_summary": "3 approval gate(s)",
+      "artifact_summaries": [
+        {
+          "name": "sample_design_studio_owner.md",
+          "type": "md",
+          "label": "meeting/sample_design_studio_owner.md"
+        },
+        {
+          "name": "sample_growth_agency_founder.md",
+          "type": "md",
+          "label": "meeting/sample_growth_agency_founder.md"
+        },
+        {
+          "name": "sample_performance_marketing_partner.md",
+          "type": "md",
+          "label": "meeting/sample_performance_marketing_partner.md"
+        },
+        {
+          "name": "sample_design_studio_owner.md",
+          "type": "md",
+          "label": "research/sample_design_studio_owner.md"
+        },
+        {
+          "name": "sample_growth_agency_founder.md",
+          "type": "md",
+          "label": "research/sample_growth_agency_founder.md"
+        },
+        {
+          "name": "sample_performance_marketing_partner.md",
+          "type": "md",
+          "label": "research/sample_performance_marketing_partner.md"
+        },
+        {
+          "name": "CHANNEL_LAUNCH_PACK.md",
+          "type": "md",
+          "label": "founder-led-agency-v011/CHANNEL_LAUNCH_PACK.md"
+        },
+        {
+          "name": "DIRECTORY_SOURCING_WORKFLOW.md",
+          "type": "md",
+          "label": "founder-led-agency-v011/DIRECTORY_SOURCING_WORKFLOW.md"
+        },
+        {
+          "name": "GTM_RND_PACKET.md",
+          "type": "md",
+          "label": "founder-led-agency-v011/GTM_RND_PACKET.md"
+        },
+        {
+          "name": "status-report.md",
+          "type": "md",
+          "label": "reports/status-report.md"
+        },
+        {
+          "name": "REVIEW.md",
+          "type": "md",
+          "label": "founder-led-agency-v011/REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": "sample_creative_cafe",
+      "type": "creative_campaign",
+      "status": "intake",
+      "goal": "Create a draft-only mini campaign concept for a café/restaurant. No paid generation or public posting.",
+      "next_action": "Create creative brief and prompt batch template.",
+      "safety": "No external actions allowed. Draft, evaluate, report, and stop before send/post/spend.",
+      "approval_summary": "1 approval gate(s)",
+      "artifact_summaries": [
+        {
+          "name": "campaign-brief.md",
+          "type": "md",
+          "label": "briefs/campaign-brief.md"
+        },
+        {
+          "name": "evaluator-notes.md",
+          "type": "md",
+          "label": "evaluations/evaluator-notes.md"
+        },
+        {
+          "name": "image-prompts.md",
+          "type": "md",
+          "label": "handoffs/image-prompts.md"
+        },
+        {
+          "name": "final-report.md",
+          "type": "md",
+          "label": "reports/final-report.md"
+        }
+      ]
+    },
+    {
+      "id": "sample_relationship_ai_sme",
+      "type": "relationship_outreach",
+      "status": "intake",
+      "goal": "Prepare draft-only relationship outreach for AI-curious founder-led service businesses. No sending.",
+      "next_action": "Create sample prospects and draft research/outreach templates.",
+      "safety": "No external actions allowed. Draft, evaluate, report, and stop before send/post/spend.",
+      "approval_summary": "3 approval gate(s)",
+      "artifact_summaries": [
+        {
+          "name": "sample_agency_founder_01.md",
+          "type": "md",
+          "label": "meeting/sample_agency_founder_01.md"
+        },
+        {
+          "name": "sample_agency_founder_01.md",
+          "type": "md",
+          "label": "research/sample_agency_founder_01.md"
+        },
+        {
+          "name": "status-report.md",
+          "type": "md",
+          "label": "reports/status-report.md"
+        }
+      ]
+    }
+  ]
+}
